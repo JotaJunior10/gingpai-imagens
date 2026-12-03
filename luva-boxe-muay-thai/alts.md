@@ -23,3 +23,4 @@
 | Descrição bloco 4 | luva-de-boxe-muay-thai-gingpai-b4-palma-tela.webp | Close da tela de ventilação na palma da luva GINGPAI |
 | Descrição bloco 5a | luva-de-boxe-muay-thai-gingpai-b5-preto-dourado.webp | Luva de boxe GINGPAI preta e dourada vista de frente e de lado |
 | Descrição bloco 5b | luva-de-boxe-muay-thai-gingpai-b5-branco-dourado.webp | Luva de boxe GINGPAI branca e dourada vista de frente e de lado |
+| Descrição faixa | luva-de-boxe-muay-thai-gingpai-b6-faixa-treino.webp | Luva de boxe GINGPAI preta e dourada no punho durante o treino na academia |
