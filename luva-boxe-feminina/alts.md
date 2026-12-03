@@ -18,3 +18,4 @@
 | Descrição bloco 4 | luva-de-boxe-feminina-gingpai-b4-couro-lilas.webp | Close do couro PU lilás com o grafismo branco da luva GINGPAI |
 | Descrição bloco 5a | luva-de-boxe-feminina-gingpai-b5-rosa.webp | Par de luvas de boxe feminina GINGPAI rosa |
 | Descrição bloco 5b | luva-de-boxe-feminina-gingpai-b5-lilas.webp | Par de luvas de boxe feminina GINGPAI lilás |
+| Descrição faixa | luva-de-boxe-feminina-gingpai-b6-faixa-treino-verde.webp | Mulher em guarda com luva de boxe feminina GINGPAI verde na academia |
