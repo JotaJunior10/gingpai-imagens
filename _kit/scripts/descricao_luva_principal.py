@@ -124,7 +124,7 @@ def build(src_fn):
         return (f'<figure style="margin:0;flex:1 1 0">{img(key, src_fn)}'
                 f'<figcaption style="font-size:15px;font-weight:500;color:{INK};margin-top:8px">{cap}</figcaption></figure>')
     o.append(f'<div class="gp-mv" style="margin:0 0 34px"><h2 style="{H2}">Seis cores, seis pesos</h2>'
-             f'<p style="{P}">Do preto total ao branco e dourado, para quem procura uma luva de boxe masculina ou prefere cores fortes. Todas saem nos seis pesos. Procura rosa, lilás ou verde? Veja a <a href="{LINK_FEM}" style="color:{BLUE};font-weight:600;text-decoration:underline">luva de boxe feminina</a>.</p>'
+             f'<p style="{P}">Do preto total ao branco e dourado, para quem procura uma luva de boxe masculina ou prefere cores fortes. Todas saem nos seis pesos.</p>'
              f'<div class="gp-duo" style="display:flex;gap:12px;margin-top:14px">{fig("b5a", "Preto e dourado")}{fig("b5b", "Branco e dourado")}</div></div>')
     # guia
     lab = f"font-size:13px;font-weight:600;letter-spacing:.4px;text-transform:uppercase;color:#5a5a66"
@@ -201,3 +201,7 @@ m.onclick=function(){{f.classList.remove('d');m.setAttribute('aria-pressed','tru
 d.onclick=function(){{f.classList.add('d');d.setAttribute('aria-pressed','true');m.setAttribute('aria-pressed','false')}};</script></body></html>"""
 open(OUT + f'previa-{K}-v2.html', 'w').write(prev)
 print('ok', len(rascunho), len(prev))
+
+final = build(lambda f: 'https://cdn.jsdelivr.net/gh/JotaJunior10/gingpai-imagens@972cbbf141bf35b84cd0328ff713bc41d37a9fd9/luva-boxe-muay-thai/descricao/' + f)
+open(OUT + f'{K}-codigo-nuvemshop-FINAL.html', 'w').write(final)
+print('FINAL ok', len(final))
