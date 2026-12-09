@@ -24,3 +24,15 @@
 | Descrição bloco 5a | luva-de-boxe-muay-thai-gingpai-b5-preto-dourado.webp | Luva de boxe GINGPAI preta e dourada vista de frente e de lado |
 | Descrição bloco 5b | luva-de-boxe-muay-thai-gingpai-b5-branco-dourado.webp | Luva de boxe GINGPAI branca e dourada vista de frente e de lado |
 | Descrição faixa | luva-de-boxe-muay-thai-gingpai-b6-faixa-treino.webp | Luva de boxe GINGPAI preta e dourada no punho durante o treino na academia |
+
+## Descrição, sistema de imagem v2 (09/12/2026)
+| Posição | Arquivo | Alt |
+|---|---|---|
+| Bloco 01 (cena 3:2) | luva-de-boxe-muay-thai-gingpai-c1-treino-saco.webp | Soco no saco de pancada com a luva de boxe GINGPAI preta e dourada |
+| Bloco 02 (detalhe 4:5, sequência) | luva-de-boxe-muay-thai-gingpai-d2-punho-preto-dourado.webp | Tira de velcro com o selo GINGPAI no punho da luva preta e dourada |
+| Bloco 02 | luva-de-boxe-muay-thai-gingpai-d2-punho-preto-vermelho.webp | Tira de velcro no punho da luva GINGPAI preta e vermelha |
+| Bloco 02 | luva-de-boxe-muay-thai-gingpai-d2-punho-branco-dourado.webp | Tira de velcro no punho da luva GINGPAI branca e dourada |
+| Bloco 03 (cena 3:2) | luva-de-boxe-muay-thai-gingpai-c3-treino-aparador.webp | Treino de aparador com a luva de boxe GINGPAI preta e dourada em guarda |
+| Faixa (celular 2:3 e computador 21:9) | luva-de-boxe-muay-thai-gingpai-faixa-cel.webp / -faixa-pc.webp | Luva de boxe GINGPAI preta e dourada em guarda durante o treino na academia |
+| Bloco 04 (detalhe 4:5) | luva-de-boxe-muay-thai-gingpai-d4-palma-tela.webp | Close da tela de ventilação na palma da luva GINGPAI |
+| Cores (1:1) | luva-de-boxe-muay-thai-gingpai-cor-preto-dourado-1x1.webp / -cor-branco-dourado-1x1.webp | Luva de boxe GINGPAI preta e dourada / branca e dourada vista de frente e de lado |
