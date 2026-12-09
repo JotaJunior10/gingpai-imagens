@@ -1,0 +1,35 @@
+<script>
+(function(){
+var R=document.getElementById('gp-landing');if(!R||R.dataset.gpOn)return;R.dataset.gpOn='1';
+if(!document.querySelector('link[href*="League+Gothic"]')){var l=document.createElement('link');l.rel='stylesheet';l.href='https://fonts.googleapis.com/css2?family=League+Gothic&display=swap';document.head.appendChild(l);}
+var red=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+var s=document.createElement('style');s.textContent=
+'@media (min-width:760px){#gp-landing .gp-wide>.gp-img{flex:0 0 58%!important;margin:0!important;border-radius:10px!important}#gp-landing .gp-band{margin:0 0 48px!important}#gp-landing .gp-band{aspect-ratio:21/9!important}#gp-landing .gp-band img{object-position:50% 92%!important}#gp-landing .gp-band-tx{justify-content:center!important;width:62%;box-sizing:border-box;padding:44px!important;background:linear-gradient(90deg,rgba(1,1,12,.9) 0%,rgba(1,1,12,.6) 60%,rgba(1,1,12,0) 100%)!important}#gp-landing .gp-side>.gp-img{flex:0 0 48%!important;aspect-ratio:4/3.4!important}#gp-landing .gp-side{gap:44px!important;margin-bottom:48px!important}#gp-landing .gp-side p{font-size:clamp(19px,1.8vw,22px)!important}#gp-landing .gp-wide{margin-bottom:48px!important}#gp-landing .gp-band{border-radius:12px;margin-left:0!important;margin-right:0!important}#gp-landing .gp-duo{max-width:760px}}'+
+(red?'':'#gp-landing .gp-mv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}#gp-landing .gp-mv.gp-l{transform:translateX(-36px)}#gp-landing .gp-mv.gp-r{transform:translateX(36px)}#gp-landing .gp-mv.gp-in{opacity:1;transform:none}#gp-landing .gp-img img{transform:scale(1.1);transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}#gp-landing .gp-img.gp-in img{transform:scale(1)}#gp-landing .gp-img:hover img{transform:scale(1.04)}#gp-landing .gp-hl .gp-mv:nth-child(2){transition-delay:.1s}#gp-landing .gp-hl .gp-mv:nth-child(3){transition-delay:.2s}#gp-landing .gp-bar{transform:scaleY(0);transform-origin:top;transition:transform .6s .3s ease}#gp-landing .gp-guide.gp-in .gp-bar{transform:scaleY(1)}')+
+'#gp-landing summary::-webkit-details-marker{display:none}#gp-landing summary .gp-plus{transition:transform .25s}#gp-landing details[open] summary .gp-plus{transform:rotate(45deg)}'+
+'#gp-fixo{position:fixed;left:0;right:0;bottom:0;display:flex;justify-content:center;padding:10px 16px;padding-bottom:calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid #e2e2e8;box-shadow:0 -4px 16px rgba(1,1,12,.08);z-index:9990;transition:opacity .3s,transform .3s}#gp-fixo.gp-off{opacity:0;transform:translateY(100%);pointer-events:none}#gp-fixo a{width:100%;max-width:560px;height:52px;display:flex;align-items:center;justify-content:center;background:#0c0cf4;color:#f4f4f4;text-decoration:none;font-family:"League Gothic",Impact,sans-serif;font-size:25px;letter-spacing:1px;text-transform:uppercase;border-radius:6px}';
+document.head.appendChild(s);
+var els=R.querySelectorAll('.gp-mv,.gp-guide');
+if(red||!('IntersectionObserver' in window)){for(var i=0;i<els.length;i++)els[i].classList.add('gp-in');}
+else{var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('gp-in');io.unobserve(e.target);}});},{threshold:.15});for(var j=0;j<els.length;j++)io.observe(els[j]);}
+var rw=R.querySelector('.gp-rows'),oz=R.querySelectorAll('.gp-oz');
+if(rw&&oz.length===6){var LB=['12 a 16 cm','16 a 18 cm','18 a 20 cm','20 a 21 cm','21 a 22 cm','22 a 23 cm'],OZ=['6 oz','8 oz','10 oz','12 oz','14 oz','16 oz'],LV=['22,5 × 13 cm','26 × 15 cm','29 × 15,5 cm','29,5 × 16,5 cm','30 × 18 cm','30 × 18,5 cm'];
+var bx=document.createElement('div');bx.style.cssText='margin:0 0 16px';
+var h='<p style="font-size:15px;font-weight:600;letter-spacing:.4px;text-transform:uppercase;color:#01010c;margin:0 0 10px">Qual o comprimento da sua mão?</p><div style="display:flex;flex-wrap:wrap;gap:8px">';
+for(var c=0;c<6;c++)h+='<span class="gp-chip" role="button" tabindex="0" style="display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:2px solid #01010c;border-radius:6px;font-size:15px;font-weight:600;color:#01010c;background:#fff;cursor:pointer;user-select:none">'+LB[c]+'</span>';
+h+='</div><p class="gp-res" aria-live="polite" style="font-size:17px;line-height:1.45;color:#45454f;margin:12px 0 0;min-height:52px">Toque em uma medida para ver o seu peso.</p>';
+bx.innerHTML=h;rw.parentNode.insertBefore(bx,rw);
+var ch=bx.querySelectorAll('.gp-chip'),rs=bx.querySelector('.gp-res');
+var pick=function(k){for(var q=0;q<6;q++){var on=q===k;ch[q].style.background=on?'#0c0cf4':'#fff';ch[q].style.color=on?'#f4f4f4':'#01010c';ch[q].style.borderColor=on?'#0c0cf4':'#01010c';ch[q].setAttribute('aria-pressed',on?'true':'false');oz[q].style.background=on?'#ececfe':'transparent';oz[q].style.boxShadow=on?'inset 5px 0 0 #0c0cf4':'none';}
+rs.innerHTML='<span style="color:#45454f">Seu peso: </span><b style="font-family:\'League Gothic\',Impact,sans-serif;font-weight:400;font-size:40px;line-height:1;color:#0c0cf4;text-transform:uppercase;vertical-align:-4px">'+OZ[k]+'</b><span style="color:#45454f"> · luva de '+LV[k]+'</span>';};
+for(var z=0;z<6;z++)(function(k){ch[k].addEventListener('click',function(){pick(k);});ch[k].addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();pick(k);}});})(z);}
+var form=document.querySelector('form.js-product-form')||document.querySelector('.js-product-form');
+var real=document.querySelector('.js-addtocart')||(form&&form.querySelector('[type=submit]'));
+if(document.querySelector('.js-product-buy-container-fixed,.product-buy-container-fixed'))return;
+var w=document.createElement('div');w.id='gp-fixo';w.className='gp-off';w.innerHTML='<a href="#" role="button">Adicionar ao carrinho</a>';document.body.appendChild(w);
+var a=w.firstChild,inDesc=false,realVis=false;
+function upd(){w.classList.toggle('gp-off',!inDesc||realVis);}
+if('IntersectionObserver' in window){new IntersectionObserver(function(es){inDesc=es[0].isIntersecting;upd();}).observe(R);if(real)new IntersectionObserver(function(es){realVis=es[0].isIntersecting;upd();}).observe(real);}
+a.addEventListener('click',function(e){e.preventDefault();if(a.dataset.b)return;var bt=document.querySelector('.js-addtocart')||(form&&form.querySelector('[type=submit]'));if(!bt&&!form)return;a.dataset.b='1';a.textContent='Adicionando ao carrinho';if(bt)bt.click();else form.submit();setTimeout(function(){a.textContent='Adicionar ao carrinho';a.dataset.b='';},2500);});
+})();
+</script>
