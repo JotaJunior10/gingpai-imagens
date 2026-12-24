@@ -1,7 +1,7 @@
 /* GINGPAI: restaura a descrição original (o filtro da vitrine remove vídeo, script e layout). */
 (function(){
   if(window.__gpDesc)return;window.__gpDesc=1;
-  var BASE='https://cdn.jsdelivr.net/gh/JotaJunior10/gingpai-imagens@main/_gp/desc/';
+  var BASE='https://raw.githubusercontent.com/JotaJunior10/gingpai-imagens/main/_gp/desc/';
   function txt(el){var c=el.cloneNode(true);var x=c.querySelectorAll('script,style');for(var i=0;i<x.length;i++)x[i].parentNode.removeChild(x[i]);return (c.textContent||'').toLowerCase().replace(/[^a-z0-9à-ú]/g,'');}
   function go(){
     var R=document.getElementById('gp-landing');if(!R||R.getAttribute('data-gp-ok'))return;
